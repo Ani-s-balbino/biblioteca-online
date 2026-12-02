@@ -12,7 +12,7 @@ const globaisJest = {
 module.exports = defineConfig([
   expo,
   {
-    ignores: ['node_modules/**', 'dist/**', 'web-build/**'],
+    ignores: ['node_modules/**', 'dist/**', 'web-build/**', 'e2e-build/**', 'test-results/**', 'playwright-report/**'],
   },
   {
     files: ['__tests__/**/*.js', 'jest.setup.js'],
