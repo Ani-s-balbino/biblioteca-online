@@ -24,7 +24,7 @@ function Resumo({ rotulo, valor, rota, testID }) {
         testID={`${testID}_editar`}
         style={styles.editar}
       >
-        <Icone nome="edit" cor={cores.azulPrimario} />
+        <Icone nome="edit" cor={cores.primario} />
       </Pressable>
     </View>
   );

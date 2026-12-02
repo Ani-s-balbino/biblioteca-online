@@ -18,7 +18,7 @@ export default function CaixaSelecao({ rotulo, descricao, marcado, aoAlternar, t
       aria-checked={!!marcado}
       style={styles.linha}
     >
-      <Icone nome={icone} tamanho={28} cor={marcado ? cores.azulPrimario : cores.textoSecundario} />
+      <Icone nome={icone} tamanho={28} cor={marcado ? cores.primario : cores.textoSecundario} />
       <View style={styles.textos}>
         <Text style={styles.rotulo}>{rotulo}</Text>
         {!!descricao && <Text style={styles.descricao}>{descricao}</Text>}

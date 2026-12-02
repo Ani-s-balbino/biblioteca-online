@@ -54,7 +54,7 @@ export default function Cabecalho({ navigation, route, options, back }) {
           testID="cabecalho_ajuda"
           style={styles.botao}
         >
-          <Icone nome="help-outline" cor={cores.azulPrimario} tamanho={28} />
+          <Icone nome="help-outline" cor={cores.primario} tamanho={28} />
         </Pressable>
       ) : (
         <View style={styles.botao} />
@@ -66,7 +66,7 @@ export default function Cabecalho({ navigation, route, options, back }) {
 const styles = StyleSheet.create({
   barra: {
     flexDirection: 'row', alignItems: 'center', backgroundColor: cores.branco,
-    paddingHorizontal: 4, paddingBottom: 4, borderBottomWidth: 1, borderBottomColor: '#E0E0E0',
+    paddingHorizontal: 4, paddingBottom: 4, borderBottomWidth: 1, borderBottomColor: cores.linha,
   },
   botao: { width: TOQUE_MINIMO, height: TOQUE_MINIMO, alignItems: 'center', justifyContent: 'center' },
   titulo: { flex: 1, textAlign: 'center', fontSize: 19, fontWeight: '700', color: cores.textoPrincipal },

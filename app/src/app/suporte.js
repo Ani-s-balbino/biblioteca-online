@@ -57,7 +57,7 @@ export default function Suporte() {
     <Tela testID="tela_suporte">
       <Cartao>
         <View style={styles.opcao}>
-          <Icone nome="record-voice-over" tamanho={30} cor={cores.azulPrimario} />
+          <Icone nome="record-voice-over" tamanho={30} cor={cores.primario} />
           <View style={{ flex: 1 }}>
             <Text style={styles.titulo}>Leitura contínua pelo TalkBack</Text>
             <Text style={styles.texto}>
@@ -70,7 +70,7 @@ export default function Suporte() {
 
       <Cartao>
         <View style={styles.opcao}>
-          <Icone nome="support-agent" tamanho={30} cor={cores.azulPrimario} />
+          <Icone nome="support-agent" tamanho={30} cor={cores.primario} />
           <View style={{ flex: 1 }}>
             <Text style={styles.titulo}>Contato com suporte especializado</Text>
             <Text style={styles.texto}>WhatsApp e telefone dedicados à acessibilidade.</Text>
@@ -87,7 +87,7 @@ export default function Suporte() {
 
       <Cartao>
         <View style={styles.opcao}>
-          <Icone nome="accessibility" tamanho={30} cor={cores.azulPrimario} />
+          <Icone nome="accessibility" tamanho={30} cor={cores.primario} />
           <View style={{ flex: 1 }}>
             <Text style={styles.titulo}>Recursos de acessibilidade</Text>
             <Text style={styles.texto}>Como navegar com leitor de tela e atalhos disponíveis.</Text>

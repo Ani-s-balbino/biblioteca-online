@@ -136,7 +136,7 @@ export default function Perfil() {
 
 const styles = StyleSheet.create({
   topo: { flexDirection: 'row', alignItems: 'center', gap: 16 },
-  foto: { width: 84, height: 84, borderRadius: 42, backgroundColor: cores.azulPrimario, alignItems: 'center', justifyContent: 'center' },
+  foto: { width: 84, height: 84, borderRadius: 42, backgroundColor: cores.primario, alignItems: 'center', justifyContent: 'center' },
   iniciais: { color: cores.branco, fontSize: 30, fontWeight: '700' },
   nome: { fontSize: 21, fontWeight: '700', color: cores.textoPrincipal },
   email: { fontSize: 16, color: cores.textoSecundario },
