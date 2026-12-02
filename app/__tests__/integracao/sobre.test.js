@@ -32,6 +32,7 @@ describe('tela de apresentação (integração)', () => {
     expect(screen.getByText('Biblioteca Online')).toBeTruthy();
     expect(screen.getByText(apresentacao.curso)).toBeTruthy();
     expect(screen.getByText(apresentacao.instituicao)).toBeTruthy();
+    expect(screen.getByText('Autor: Anicler Santana Balbino')).toBeTruthy();
   });
 
   test('lista o que o aplicativo faz, em texto', async () => {
