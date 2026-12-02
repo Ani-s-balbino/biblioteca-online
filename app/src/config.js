@@ -23,10 +23,10 @@ export const contaDeTeste = { email: 'teste@biblioteca.com', senha: '123456' };
 // Entrar com este e-mail simula o servidor fora do ar.
 export const emailServicoIndisponivel = 'indisponivel@teste.com';
 
-// Dados da apresentação do aplicativo (tela Sobre). Preencha o autor para aparecer na tela.
+// Dados da apresentação do aplicativo (tela Sobre).
 export const apresentacao = {
   curso: 'Trabalho de conclusão do curso Técnico em Análise e Desenvolvimento de Sistemas',
   instituicao: 'IFSULDEMINAS (Instituto Federal do Sul de Minas Gerais)',
-  autor: '',
+  autor: 'Anicler Santana Balbino',
   ano: 2026,
 };
