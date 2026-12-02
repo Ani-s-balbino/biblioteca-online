@@ -1,4 +1,4 @@
-// Editar Perfil: nome e e-mail
+// Editar perfil: nome e e-mail
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 

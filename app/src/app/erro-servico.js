@@ -22,7 +22,7 @@ export default function ErroServico() {
         <Icone nome="warning" tamanho={52} cor={cores.branco} />
       </View>
       <Text style={styles.mensagem} testID="erro_servico_mensagem">{MENSAGEM}</Text>
-      <Botao titulo="Tentar Novamente" onPress={() => router.back()} testID="erro_servico_tentar" style={styles.botao} />
+      <Botao titulo="Tentar novamente" onPress={() => router.back()} testID="erro_servico_tentar" style={styles.botao} />
     </View>
   );
 }

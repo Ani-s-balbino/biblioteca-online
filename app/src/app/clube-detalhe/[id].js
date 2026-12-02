@@ -66,7 +66,7 @@ export default function ClubeSelecionado() {
             aoEnviar={(texto, aoResponder) => enviarMensagem({ tipo: 'clube', id: clube.id }, texto, aoResponder)}
             prefixoTeste="clube_chat"
           />
-          <Botao titulo="Sair do Clube" variante="perigo" onPress={sair} testID="clube_sair" />
+          <Botao titulo="Sair do clube" variante="perigo" onPress={sair} testID="clube_sair" />
         </>
       ) : (
         <Cartao>

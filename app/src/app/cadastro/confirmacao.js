@@ -58,7 +58,7 @@ export default function CadastroConfirmacao() {
       <Resumo rotulo="Endereço" valor={endereco} rota="/cadastro/endereco" testID="confirmacao_endereco" />
       <Resumo rotulo="Gêneros" valor={generos} rota="/cadastro/generos" testID="confirmacao_generos" />
       <Resumo rotulo="Recebimento" valor={recebimento} rota="/cadastro/recebimento" testID="confirmacao_recebimento" />
-      <Botao titulo="Confirmar Cadastro" variante="sucesso" onPress={confirmar} testID="cadastro_confirmar" />
+      <Botao titulo="Confirmar cadastro" variante="sucesso" onPress={confirmar} testID="cadastro_confirmar" />
     </Tela>
   );
 }

@@ -92,7 +92,7 @@ export default function Perfil() {
         />
       </Cartao>
 
-      <Titulo>Meus Empréstimos</Titulo>
+      <Titulo>Meus empréstimos</Titulo>
       <Cartao testID="perfil_emprestimos">
         {meus.emprestimos.length === 0 && <Paragrafo secundario>Nenhum empréstimo ainda.</Paragrafo>}
         {meus.emprestimos.map((e) => {
@@ -109,7 +109,7 @@ export default function Perfil() {
         })}
       </Cartao>
 
-      <Titulo>Minhas Resenhas</Titulo>
+      <Titulo>Minhas resenhas</Titulo>
       <Cartao testID="perfil_resenhas">
         {minhasResenhas.length === 0 && <Paragrafo secundario>Você ainda não escreveu resenhas.</Paragrafo>}
         {minhasResenhas.map((r) => (
@@ -120,7 +120,7 @@ export default function Perfil() {
         ))}
       </Cartao>
 
-      <Botao titulo="Editar Perfil" onPress={() => router.push('/editar-perfil')} testID="perfil_editar" />
+      <Botao titulo="Editar perfil" onPress={() => router.push('/editar-perfil')} testID="perfil_editar" />
 
       <Titulo>Mais opções</Titulo>
       <Cartao style={{ gap: 0 }}>
