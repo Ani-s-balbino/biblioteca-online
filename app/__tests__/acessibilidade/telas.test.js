@@ -49,7 +49,7 @@ describe('nomes e papéis para leitor de tela (acessibilidade)', () => {
   test('login: campos, botões e link têm nome e papel corretos', async () => {
     await comApp(<Login />);
     // O título da tela (cabeçalho) vem da barra do app. O logotipo é só uma imagem com nome, para não repetir o título.
-    expect(screen.getByRole('image', { name: 'Logotipo Biblioteca Online' })).toBeTruthy();
+    expect(screen.getByRole('image', { name: 'Logotipo Biblioteca Online, com a capa do aplicativo' })).toBeTruthy();
     expect(screen.getByLabelText('E-mail')).toBeTruthy();
     expect(screen.getByLabelText('Senha')).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Entrar' })).toBeTruthy();

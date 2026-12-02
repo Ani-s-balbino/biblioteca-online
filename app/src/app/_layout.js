@@ -41,6 +41,7 @@ export default function LayoutRaiz() {
           <Stack.Screen name="suporte" options={{ title: 'Suporte de acessibilidade' }} />
           <Stack.Screen name="ajuda" options={{ title: 'Ajuda' }} />
           <Stack.Screen name="chat-suporte" options={{ title: 'Chat ao vivo' }} />
+          <Stack.Screen name="sobre" options={{ title: 'Sobre o aplicativo' }} />
         </Stack>
       </AppProvider>
     </SafeAreaProvider>
