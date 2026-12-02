@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Build dos testes de navegador
+e2e-build/
+test-results/
+playwright-report/
