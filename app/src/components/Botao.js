@@ -55,7 +55,7 @@ export default function Botao({
   );
 }
 
-// Link de texto (Azul Secundário, sublinhado). Usar sobre fundo branco.
+// Link de texto (Azul Secundário, sublinhado). Passa no contraste sobre o fundo claro e sobre branco.
 export function Link({ titulo, onPress, testID, dica, style, centralizado = true }) {
   return (
     <Pressable
