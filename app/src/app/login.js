@@ -120,6 +120,6 @@ export default function Login() {
 
 const styles = StyleSheet.create({
   logo: { alignItems: 'center', gap: 6, paddingTop: 8, paddingBottom: 4 },
-  capaLogin: { width: 120, height: 150, borderRadius: 14, backgroundColor: cores.linha },
+  capaLogin: { width: '42%', maxWidth: 180, aspectRatio: 4 / 5, borderRadius: 14, backgroundColor: cores.linha },
   logoTexto: { fontSize: 26, fontWeight: '700', color: cores.primario },
 });
