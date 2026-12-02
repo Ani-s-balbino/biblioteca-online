@@ -170,7 +170,7 @@ Canais em cartões, cada um com ícone desenhado e botão: **Telefone** (**Ligar
 - Contraste mínimo: texto 4,5:1; controles e bordas 3:1.
 - Reflow até 400% de zoom sem rolagem horizontal.
 - Capas com texto alternativo; sinopses em texto, nunca em imagem.
-- Testes automatizados (unidade, integração e acessibilidade) rodam com `npm test`, e os `testID` estão em `app/IDS-DE-TESTE.md`.
+- Testes automatizados (unidade, integração e acessibilidade) rodam com `npm test`. Testes de navegador (Playwright) rodam com `npm run test:e2e`. Os `testID` estão em `app/IDS-DE-TESTE.md`.
 - Verificação manual com TalkBack (Android) e VoiceOver (iOS) em cada fluxo desta spec. Ainda pendente neste protótipo.
 
 ## 13. Histórico desta revisão (2026-12)
@@ -180,6 +180,7 @@ Canais em cartões, cada um com ícone desenhado e botão: **Telefone** (**Ligar
 - **Proteção das abas:** acesso direto a uma aba sem conta leva ao Login (antes, Perfil ficava em branco).
 - **Logotipo do Login:** é uma imagem com nome ("Logotipo Biblioteca Online"). O título da tela continua sendo o único cabeçalho.
 - **Anúncios:** o temporizador de anúncio do TalkBack não tenta mais carregar o módulo depois do fim da tela ou do teste.
-- **Testes:** `npm test` roda unidade, integração e acessibilidade (50 testes). Os scripts `test:unidade`, `test:integracao` e `test:acessibilidade` usam a flag `--testPathPatterns` do Jest 30.
+- **Testes:** `npm test` roda unidade, integração e acessibilidade (81 testes). Os scripts `test:unidade`, `test:integracao` e `test:acessibilidade` usam a flag `--testPathPatterns` do Jest 30.
+- **Cobertura adicionada:** cadastro (7 etapas, validação, CEP, recebimento, Termos e confirmação), clube (lista, participar, chat, sair), tela de serviço indisponível e proteção das abas. Testes de navegador (Playwright): cadastro completo, clube com chat, serviço indisponível e validação da etapa 1.
 - **Pendências:** verificação manual com TalkBack e VoiceOver em aparelho real, ainda não feita.
 

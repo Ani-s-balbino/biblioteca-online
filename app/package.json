@@ -22,6 +22,7 @@
     "react-native-web": "^0.21.4"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@testing-library/react-native": "^14.1.1",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.16"
@@ -36,13 +37,18 @@
     "test:unidade": "jest --testPathPatterns unidade",
     "test:integracao": "jest --testPathPatterns integracao",
     "lint": "eslint .",
-    "lint:corrigir": "eslint . --fix"
+    "lint:corrigir": "eslint . --fix",
+    "test:e2e": "playwright test"
   },
   "private": true,
   "jest": {
     "preset": "jest-expo",
     "setupFiles": [
       "./jest.setup.js"
+    ],
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/e2e/"
     ]
   }
 }

@@ -85,6 +85,14 @@ Os elementos importantes têm `testID`. A lista completa, tela por tela, está n
 - No Android, o `testID` aparece como **resource-id** no Appium Inspector e no uiautodev. Confira no inspetor qual formato aparece no seu aparelho.
 - O nome lido pelo TalkBack aparece como **content-desc**. Ele serve para a estratégia "accessibility id" do Appium, por exemplo `Entrar` ou `Voltar`.
 
+## Testes de navegador (Playwright)
+
+Para testar o aplicativo no navegador, de ponta a ponta, rode `npm run test:e2e`. O comando gera a versão web, sobe um servidor local e abre o Chrome instalado no computador. Não precisa baixar navegadores.
+
+Os testes cobrem o cadastro completo (7 etapas, com o CEP simulado), a validação da etapa 1, a participação em um clube com envio de mensagem no chat e a tela de serviço indisponível.
+
+Os testes de tela e de fluxo (sem navegador) rodam com `npm test`. Eles cobrem cadastro, clube, erro de serviço e Termos.
+
 ## Onde fica cada coisa
 
 - `src/app/`: as telas. Cada arquivo é uma tela, e o nome do arquivo é o endereço dela. Por exemplo, `src/app/login.js` é a tela de login.
