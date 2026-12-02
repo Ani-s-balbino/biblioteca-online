@@ -135,7 +135,7 @@ const styles = StyleSheet.create({
   },
   caixaErro: { borderColor: cores.vermelhoErro },
   valor: { fontSize: 17, color: cores.textoPrincipal, flex: 1 },
-  placeholder: { color: '#757575' },
+  placeholder: { color: cores.textoSecundario },
   erro: { color: cores.vermelhoErro, fontSize: 15, fontWeight: '600' },
   modal: { flex: 1, backgroundColor: cores.branco },
   topo: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: 16 },

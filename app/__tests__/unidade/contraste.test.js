@@ -16,11 +16,11 @@ function contraste(a, b) {
 
 describe('contraste das cores (unidade, WCAG 2.2 AA)', () => {
   test.each([
-    ['texto branco sobre azul primário', cores.branco, cores.azulPrimario, 4.5],
+    ['texto branco sobre azul primário', cores.branco, cores.primario, 4.5],
     ['texto branco sobre verde de ação', cores.branco, cores.verdeAcao, 4.5],
     ['texto branco sobre vermelho de erro', cores.branco, cores.vermelhoErro, 4.5],
-    ['link azul secundário sobre cartão branco', cores.azulSecundario, cores.branco, 4.5],
-    ['link azul secundário sobre fundo da tela', cores.azulSecundario, cores.fundoClaro, 4.5],
+    ['link azul secundário sobre cartão branco', cores.secundario, cores.branco, 4.5],
+    ['link azul secundário sobre fundo da tela', cores.secundario, cores.fundoClaro, 4.5],
     ['erro vermelho sobre fundo da tela', cores.vermelhoErro, cores.fundoClaro, 4.5],
     ['texto principal sobre fundo da tela', cores.textoPrincipal, cores.fundoClaro, 4.5],
     ['texto secundário sobre fundo da tela', cores.textoSecundario, cores.fundoClaro, 4.5],

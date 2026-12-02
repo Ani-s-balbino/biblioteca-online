@@ -49,7 +49,7 @@ export default function ClubeSelecionado() {
       <Cartao>
         {clube.agenda.map((a) => (
           <View key={a.id} style={styles.agenda} accessible accessibilityLabel={`${a.data}. ${a.texto}`}>
-            <Icone nome="event" cor={cores.azulPrimario} />
+            <Icone nome="event" cor={cores.primario} />
             <View style={{ flex: 1 }}>
               <Text style={styles.data}>{a.data}</Text>
               <Text style={styles.texto}>{a.texto}</Text>

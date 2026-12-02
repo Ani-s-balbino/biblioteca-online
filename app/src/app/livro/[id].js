@@ -108,7 +108,7 @@ const styles = StyleSheet.create({
   topo: { flexDirection: 'row', gap: 16 },
   autor: { fontSize: 17, color: cores.textoSecundario },
   etiquetas: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 4 },
-  etiqueta: { fontSize: 13, fontWeight: '700', color: '#0D47A1', backgroundColor: cores.azulClaro, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
+  etiqueta: { fontSize: 13, fontWeight: '700', color: cores.secundario, backgroundColor: cores.primarioClaro, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4 },
   resenhaAutor: { fontSize: 16, fontWeight: '700', color: cores.textoPrincipal },
   resenhaTexto: { fontSize: 16, color: cores.textoPrincipal, lineHeight: 23, marginTop: 4 },
 });

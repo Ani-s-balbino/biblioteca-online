@@ -73,12 +73,12 @@ const styles = StyleSheet.create({
   vazio: { fontSize: 16, color: cores.textoSecundario },
   msg: { padding: 10, borderRadius: 10, maxWidth: '88%' },
   outra: { backgroundColor: cores.fundoClaro, alignSelf: 'flex-start' },
-  minha: { backgroundColor: cores.azulClaro, alignSelf: 'flex-end' },
-  autor: { fontSize: 14, fontWeight: '700', color: cores.azulPrimario },
+  minha: { backgroundColor: cores.primarioClaro, alignSelf: 'flex-end' },
+  autor: { fontSize: 14, fontWeight: '700', color: cores.primario },
   texto: { fontSize: 16, color: cores.textoPrincipal, lineHeight: 22 },
   envio: { flexDirection: 'row', alignItems: 'flex-end', gap: 8 },
   botaoEnviar: {
     width: TOQUE_MINIMO + 4, height: TOQUE_MINIMO + 4, borderRadius: 10,
-    backgroundColor: cores.azulPrimario, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: cores.primario, alignItems: 'center', justifyContent: 'center',
   },
 });

@@ -15,7 +15,7 @@ export default function CadastroRegras() {
       <Titulo>Regras de empréstimo</Titulo>
       <Cartao>
         <View style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
-          <Icone nome="menu-book" tamanho={36} cor={cores.azulPrimario} />
+          <Icone nome="menu-book" tamanho={36} cor={cores.primario} />
           <Paragrafo style={{ flex: 1 }} testID="cadastro_regras_texto">
             Os livros emprestados devem ser bem cuidados e devolvidos no estado em que foram recebidos.
             Caso contrário, poderá haver restrições futuras.

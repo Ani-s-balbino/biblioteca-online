@@ -30,7 +30,7 @@ export default function LayoutAbas() {
     <Tabs
       screenOptions={{
         header: (props) => <Cabecalho {...props} />,
-        tabBarActiveTintColor: cores.azulPrimario,
+        tabBarActiveTintColor: cores.primario,
         tabBarInactiveTintColor: cores.textoSecundario,
         tabBarItemStyle: { paddingHorizontal: 0 },
         tabBarStyle: { minHeight: 72 },

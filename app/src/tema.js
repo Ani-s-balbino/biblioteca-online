@@ -1,16 +1,17 @@
 // Cores do protótipo (WCAG 2.1) e medidas usadas em todo o aplicativo.
 export const cores = {
-  azulPrimario: '#1565C0', // botões principais e destaques
-  azulSecundario: '#1459A8', // links e botões secundários: 6,4:1 sobre #F5F5F5 (o #1976D2 original ficava em 4,2:1)
-  verdeAcao: '#1B5E20', // confirmação e sucesso
-  vermelhoErro: '#D32F2F', // alertas e erros
-  fundoClaro: '#F5F5F5', // fundo das telas
-  textoPrincipal: '#212121', // títulos e parágrafos
-  textoSecundario: '#616161', // descrições e textos auxiliares
+  primario: '#6E4220', // nogueira: botões principais e destaques (8,5:1 com texto branco)
+  secundario: '#6E4220', // links e botões secundários (7,5:1 sobre o fundo claro)
+  verdeAcao: '#1B5E20', // confirmação e sucesso (7,9:1 com texto branco)
+  vermelhoErro: '#B3261E', // alertas e erros (6,5:1 com texto branco)
+  fundoClaro: '#F6F0E6', // papel quente: fundo das telas
+  textoPrincipal: '#2B1D14', // títulos e parágrafos (14,4:1)
+  textoSecundario: '#5E4B3D', // descrições e textos auxiliares (7,3:1)
   branco: '#FFFFFF',
-  borda: '#757575', // contorno de campos: 4,6:1 sobre branco (mínimo 3:1 da WCAG 1.4.11; o #9E9E9E original ficava em 2,7:1)
-  bordaClara: '#767676', // contorno de controles como o interruptor desligado (4,5:1 sobre branco; o #BDBDBD original ficava em 1,9:1)
-  azulClaro: '#E3F2FD',
+  borda: '#7D6655', // contorno de campos: acima de 4,5:1 sobre branco (mínimo 3:1 da WCAG 1.4.11)
+  bordaClara: '#7A6252', // contorno de controles como o interruptor desligado (acima de 4,5:1 sobre branco)
+  linha: '#E6DCCB', // divisórias suaves
+  primarioClaro: '#F0DFC4',
   verdeClaro: '#E8F5E9',
   vermelhoClaro: '#FDECEA',
 };
