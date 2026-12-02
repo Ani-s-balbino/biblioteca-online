@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#F6E9D2}svg{display:block}</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <radialGradient id="luz" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3A3" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3DFC0"/>
+      <stop offset="1" stop-color="#E9CFA6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- parede e chão -->
+  <rect width="1200" height="1500" fill="url(#parede)"/>
+  <rect y="1180" width="1200" height="320" fill="#C98B5A"/>
+  <rect y="1180" width="1200" height="14" fill="#B47647"/>
+
+  <!-- estantes -->
+  <g>
+    <rect x="70" y="170" width="1060" height="28" rx="6" fill="#8D5B3A"/>
+    <rect x="70" y="430" width="1060" height="28" rx="6" fill="#8D5B3A"/>
+    <rect x="70" y="690" width="1060" height="28" rx="6" fill="#8D5B3A"/>
+    <rect x="70" y="170" width="24" height="548" fill="#7A4D30"/>
+    <rect x="1106" y="170" width="24" height="548" fill="#7A4D30"/>
+  </g>
+  <!-- livros, prateleira 1 (de cima para baixo) -->
+  <g>
+    <rect x="110" y="70" width="46" height="100" fill="#1565C0"/>
+    <rect x="160" y="84" width="38" height="86" fill="#B5543C"/>
+    <rect x="202" y="62" width="52" height="108" fill="#2E7D5B"/>
+    <rect x="258" y="90" width="34" height="80" fill="#E0A526"/>
+    <rect x="296" y="76" width="44" height="94" fill="#7B4E9E"/>
+    <rect x="344" y="96" width="36" height="74" fill="#C8553D"/>
+    <rect x="384" y="68" width="50" height="102" fill="#3C6E8F"/>
+    <rect x="440" y="88" width="40" height="82" fill="#F4B942"/>
+    <rect x="486" y="72" width="46" height="98" fill="#6C8E3E"/>
+    <rect x="538" y="94" width="36" height="76" fill="#A34C2E"/>
+    <rect x="580" y="64" width="54" height="106" fill="#2F4A6B"/>
+    <rect x="640" y="86" width="40" height="84" fill="#D96C4F"/>
+    <rect x="686" y="78" width="46" height="92" fill="#1F7A7A"/>
+    <rect x="738" y="92" width="36" height="78" fill="#E8B04B"/>
+    <rect x="780" y="70" width="48" height="100" fill="#8A3B5B"/>
+    <rect x="834" y="86" width="40" height="84" fill="#4E7D3A"/>
+    <rect x="880" y="66" width="52" height="104" fill="#1565C0"/>
+    <rect x="938" y="92" width="36" height="78" fill="#C2703D"/>
+  </g>
+  <!-- livros, prateleira 2 -->
+  <g>
+    <rect x="110" y="330" width="40" height="100" fill="#E8B04B"/>
+    <rect x="154" y="344" width="50" height="86" fill="#2F4A6B"/>
+    <rect x="208" y="326" width="36" height="104" fill="#B5543C"/>
+    <rect x="248" y="352" width="44" height="78" fill="#3F8F6B"/>
+    <rect x="296" y="336" width="52" height="94" fill="#7B4E9E"/>
+    <rect x="352" y="346" width="38" height="84" fill="#F4B942"/>
+    <rect x="394" y="328" width="46" height="102" fill="#1565C0"/>
+    <rect x="444" y="354" width="36" height="76" fill="#C8553D"/>
+    <rect x="484" y="332" width="54" height="98" fill="#6C8E3E"/>
+    <rect x="542" y="346" width="40" height="84" fill="#8A3B5B"/>
+    <rect x="586" y="326" width="46" height="104" fill="#D96C4F"/>
+    <rect x="636" y="350" width="36" height="80" fill="#2E7D5B"/>
+    <rect x="676" y="334" width="50" height="96" fill="#E0A526"/>
+    <rect x="730" y="346" width="40" height="84" fill="#3C6E8F"/>
+    <rect x="774" y="326" width="52" height="104" fill="#A34C2E"/>
+    <rect x="830" y="350" width="38" height="80" fill="#1F7A7A"/>
+    <rect x="872" y="332" width="48" height="98" fill="#F4B942"/>
+    <rect x="924" y="346" width="48" height="84" fill="#7B4E9E"/>
+  </g>
+
+  <!-- luz quente da luminária -->
+  <circle cx="930" cy="520" r="330" fill="url(#luz)"/>
+
+  <!-- luminária de chão -->
+  <rect x="922" y="520" width="16" height="660" fill="#5A3A24"/>
+  <path d="M 872 520 L 988 520 L 968 430 L 892 430 Z" fill="#FFC857"/>
+  <ellipse cx="930" cy="1184" rx="48" ry="12" fill="#5A3A24"/>
+
+  <!-- poltrona -->
+  <path d="M 380 1040 Q 380 960 470 960 L 730 960 Q 820 960 820 1040 L 820 1180 L 380 1180 Z" fill="#B5543C"/>
+  <rect x="352" y="1000" width="60" height="180" rx="22" fill="#9C4530"/>
+  <rect x="808" y="1000" width="60" height="180" rx="22" fill="#9C4530"/>
+  <rect x="380" y="1140" width="440" height="40" rx="10" fill="#9C4530"/>
+
+  <!-- menina sentada -->
+  <!-- cabelo cacheado (volume em bolinhas) -->
+  <g fill="#2B1B12">
+    <circle cx="520" cy="520" r="62"/>
+    <circle cx="600" cy="492" r="70"/>
+    <circle cx="680" cy="520" r="62"/>
+    <circle cx="470" cy="580" r="54"/>
+    <circle cx="730" cy="580" r="54"/>
+    <circle cx="500" cy="622" r="40"/>
+    <circle cx="700" cy="622" r="40"/>
+    <circle cx="560" cy="478" r="40"/>
+    <circle cx="640" cy="478" r="40"/>
+    <circle cx="600" cy="440" r="46"/>
+  </g>
+  <!-- rosto -->
+  <ellipse cx="600" cy="600" rx="82" ry="96" fill="#7A4A2B"/>
+  <!-- olhos e sorriso -->
+  <circle cx="570" cy="594" r="7" fill="#2B1B12"/>
+  <circle cx="630" cy="594" r="7" fill="#2B1B12"/>
+  <path d="M 572 640 Q 600 664 628 640" stroke="#2B1B12" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- pescoço -->
+  <rect x="572" y="686" width="56" height="60" fill="#7A4A2B"/>
+
+  <!-- tronco: suéter mostarda -->
+  <path d="M 460 760 Q 600 716 740 760 L 770 1010 Q 600 1040 430 1010 Z" fill="#E0A526"/>
+  <path d="M 540 740 Q 600 760 660 740" stroke="#C88C1A" stroke-width="8" fill="none"/>
+
+  <!-- braços segurando o livro -->
+  <path d="M 470 800 Q 430 900 520 912" stroke="#7A4A2B" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M 730 800 Q 770 900 680 912" stroke="#7A4A2B" stroke-width="40" fill="none" stroke-linecap="round"/>
+
+  <!-- livro aberto -->
+  <path d="M 520 880 L 600 900 L 680 880 L 680 960 L 600 978 L 520 960 Z" fill="#1565C0"/>
+  <path d="M 528 890 L 598 908 L 598 966 L 528 948 Z" fill="#FFF7E8"/>
+  <path d="M 672 890 L 602 908 L 602 966 L 672 948 Z" fill="#FFF7E8"/>
+  <path d="M 540 910 L 585 921 M 540 926 L 585 937 M 540 942 L 585 953" stroke="#C9B89A" stroke-width="4"/>
+  <path d="M 660 910 L 615 921 M 660 926 L 615 937 M 660 942 L 615 953" stroke="#C9B89A" stroke-width="4"/>
+
+  <!-- pernas, calça azul-marinho -->
+  <path d="M 440 1010 L 560 1010 L 560 1150 L 440 1150 Z" fill="#2F4A6B"/>
+  <path d="M 640 1010 L 760 1010 L 760 1150 L 640 1150 Z" fill="#2F4A6B"/>
+  <!-- sapatos -->
+  <ellipse cx="500" cy="1160" rx="62" ry="22" fill="#3A2A22"/>
+  <ellipse cx="700" cy="1160" rx="62" ry="22" fill="#3A2A22"/>
+
+  <!-- planta pequena -->
+  <rect x="130" y="1080" width="90" height="100" rx="10" fill="#B5543C"/>
+  <circle cx="150" cy="1050" r="40" fill="#4E7D3A"/>
+  <circle cx="190" cy="1040" r="36" fill="#6C8E3E"/>
+  <circle cx="170" cy="1010" r="30" fill="#3F8F6B"/>
+</svg>
+</body></html>
