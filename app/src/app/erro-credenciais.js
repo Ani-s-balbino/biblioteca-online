@@ -22,7 +22,7 @@ export default function ErroCredenciais() {
       </View>
       <Text style={styles.mensagem} testID="erro_credenciais_mensagem">E-mail ou senha incorretos.</Text>
       <Paragrafo secundario style={{ textAlign: 'center' }}>Confira os dados e tente de novo.</Paragrafo>
-      <Botao titulo="Tentar Novamente" onPress={() => router.back()} testID="erro_credenciais_tentar" style={styles.botao} />
+      <Botao titulo="Tentar novamente" onPress={() => router.back()} testID="erro_credenciais_tentar" style={styles.botao} />
     </View>
   );
 }

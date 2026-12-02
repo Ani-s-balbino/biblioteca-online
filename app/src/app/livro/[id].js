@@ -47,7 +47,7 @@ export default function DetalhesLivro() {
     setErro('');
     setTexto('');
     setEscrevendo(false);
-    setAviso('Resenha publicada. Ela também aparece em Perfil, Minhas Resenhas.');
+    setAviso('Resenha publicada. Ela também aparece em Perfil, Minhas resenhas.');
   }
 
   return (
