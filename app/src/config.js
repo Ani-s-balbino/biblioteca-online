@@ -22,3 +22,11 @@ export const servicos = {
 export const contaDeTeste = { email: 'teste@biblioteca.com', senha: '123456' };
 // Entrar com este e-mail simula o servidor fora do ar.
 export const emailServicoIndisponivel = 'indisponivel@teste.com';
+
+// Dados da apresentação do aplicativo (tela Sobre). Preencha o autor para aparecer na tela.
+export const apresentacao = {
+  curso: 'Trabalho de conclusão do curso Técnico em Análise e Desenvolvimento de Sistemas',
+  instituicao: 'IFSULDEMINAS (Instituto Federal do Sul de Minas Gerais)',
+  autor: '',
+  ano: 2026,
+};

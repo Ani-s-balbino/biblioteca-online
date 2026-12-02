@@ -1,16 +1,18 @@
 // Tela de Login
 import { useRouter } from 'expo-router';
 import { useRef, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from 'react-native';
 
 import Botao, { Link } from '../components/Botao';
 import Campo from '../components/Campo';
-import Icone from '../components/Icone';
 import { Aviso, Cartao, Tela } from '../components/Layout';
 import { useApp } from '../estado/AppContext';
 import { cores } from '../tema';
 import { anunciar } from '../util/acessibilidade';
+
 import { emailValido } from '../util/formatos';
+
+const capa = require('../../assets/capa-biblioteca.png');
 
 export default function Login() {
   const router = useRouter();
@@ -64,8 +66,15 @@ export default function Login() {
 
   return (
     <Tela testID="tela_login">
-      <View style={styles.logo} accessible accessibilityRole="image" accessibilityLabel="Logotipo Biblioteca Online">
-        <Icone nome="menu-book" tamanho={56} cor={cores.azulPrimario} />
+      <View style={styles.logo}>
+        <Image
+          source={capa}
+          style={styles.capaLogin}
+          resizeMode="cover"
+          accessible
+          accessibilityRole="image"
+          accessibilityLabel="Logotipo Biblioteca Online, com a capa do aplicativo"
+        />
         <Text style={styles.logoTexto}>Biblioteca Online</Text>
       </View>
 
@@ -104,11 +113,13 @@ export default function Login() {
       </Cartao>
 
       <Botao titulo="Criar conta" variante="contorno" onPress={criarConta} testID="login_criar_conta" />
+      <Link titulo="Sobre o aplicativo" onPress={() => router.push('/sobre')} testID="login_sobre" />
     </Tela>
   );
 }
 
 const styles = StyleSheet.create({
-  logo: { alignItems: 'center', gap: 6, paddingTop: 12, paddingBottom: 4 },
-  logoTexto: { fontSize: 26, fontWeight: '700', color: cores.azulPrimario },
+  logo: { alignItems: 'center', gap: 6, paddingTop: 8, paddingBottom: 4 },
+  capaLogin: { width: 120, height: 150, borderRadius: 14, backgroundColor: cores.linha },
+  logoTexto: { fontSize: 26, fontWeight: '700', color: cores.primario },
 });
