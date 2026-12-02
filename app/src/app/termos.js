@@ -65,7 +65,7 @@ export default function Termos() {
             testID="termos_aceito"
           />
           <Aviso tipo="erro" texto={erro} testID="termos_erro" />
-          <Botao titulo="Aceitar e Continuar" onPress={aceitar} testID="termos_aceitar" />
+          <Botao titulo="Aceitar e continuar" onPress={aceitar} testID="termos_aceitar" />
         </>
       ) : (
         <>
