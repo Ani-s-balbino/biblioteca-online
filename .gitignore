@@ -1,0 +1,9 @@
+# Dependências e saídas de build do app
+app/node_modules/
+app/dist/
+app/web-build/
+app/.expo/
+
+# Arquivos temporários
+*.tmp
+.DS_Store
