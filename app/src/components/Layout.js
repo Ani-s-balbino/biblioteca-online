@@ -47,7 +47,7 @@ export function Aviso({ tipo = 'info', texto, testID, anunciarAoMostrar = true }
   if (!texto) return null;
   const estilo = { erro: styles.avisoErro, sucesso: styles.avisoSucesso, info: styles.avisoInfo }[tipo];
   const icone = { erro: 'error', sucesso: 'check-circle', info: 'info' }[tipo];
-  const cor = { erro: cores.vermelhoErro, sucesso: cores.verdeAcao, info: cores.azulPrimario }[tipo];
+  const cor = { erro: cores.vermelhoErro, sucesso: cores.verdeAcao, info: cores.primario }[tipo];
   return (
     <View style={[styles.aviso, estilo]} accessible accessibilityLiveRegion="polite" testID={testID}>
       <Icone nome={icone} cor={cor} />
@@ -84,11 +84,11 @@ const styles = StyleSheet.create({
   aviso: { flexDirection: 'row', gap: 10, padding: 12, borderRadius: 10, alignItems: 'flex-start' },
   avisoErro: { backgroundColor: cores.vermelhoClaro },
   avisoSucesso: { backgroundColor: cores.verdeClaro },
-  avisoInfo: { backgroundColor: cores.azulClaro },
+  avisoInfo: { backgroundColor: cores.primarioClaro },
   avisoTexto: { flex: 1, fontSize: 16, lineHeight: 23, color: cores.textoPrincipal },
   etapas: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   etapasTexto: { fontSize: 15, color: cores.textoSecundario, fontWeight: '600' },
   marcadores: { flexDirection: 'row', gap: 5 },
-  marcador: { width: 18, height: 6, borderRadius: 3, backgroundColor: '#CFD8DC' },
-  marcadorAtivo: { backgroundColor: cores.azulPrimario },
+  marcador: { width: 18, height: 6, borderRadius: 3, backgroundColor: cores.linha },
+  marcadorAtivo: { backgroundColor: cores.primario },
 });

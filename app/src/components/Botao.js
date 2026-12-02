@@ -4,10 +4,10 @@ import { cores, raio, TOQUE_MINIMO } from '../tema';
 import Icone from './Icone';
 
 const variantes = {
-  primario: { fundo: cores.azulPrimario, texto: cores.branco, borda: cores.azulPrimario },
+  primario: { fundo: cores.primario, texto: cores.branco, borda: cores.primario },
   sucesso: { fundo: cores.verdeAcao, texto: cores.branco, borda: cores.verdeAcao },
   perigo: { fundo: cores.vermelhoErro, texto: cores.branco, borda: cores.vermelhoErro },
-  contorno: { fundo: cores.branco, texto: cores.azulPrimario, borda: cores.azulPrimario },
+  contorno: { fundo: cores.branco, texto: cores.primario, borda: cores.primario },
 };
 
 /**
@@ -87,5 +87,5 @@ const styles = StyleSheet.create({
   inativo: { opacity: 0.55 },
   pressionado: { opacity: 0.8 },
   link: { minHeight: TOQUE_MINIMO, justifyContent: 'center', paddingHorizontal: 8 },
-  linkTexto: { color: cores.azulSecundario, textDecorationLine: 'underline', fontSize: 16, fontWeight: '600' },
+  linkTexto: { color: cores.secundario, textDecorationLine: 'underline', fontSize: 16, fontWeight: '600' },
 });

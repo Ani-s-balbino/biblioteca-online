@@ -58,7 +58,7 @@ export default function Ajustavel({ rotulo, opcoes, indice, aoMudar, testID }) {
           testID={testID ? `${testID}_diminuir` : undefined}
           style={[styles.botao, indice === 0 && styles.inativo]}
         >
-          <Icone nome="remove" cor={cores.azulPrimario} />
+          <Icone nome="remove" cor={cores.primario} />
           <Text style={styles.botaoTexto}>Diminuir</Text>
         </Pressable>
         <Pressable
@@ -70,7 +70,7 @@ export default function Ajustavel({ rotulo, opcoes, indice, aoMudar, testID }) {
           testID={testID ? `${testID}_aumentar` : undefined}
           style={[styles.botao, indice === max && styles.inativo]}
         >
-          <Icone nome="add" cor={cores.azulPrimario} />
+          <Icone nome="add" cor={cores.primario} />
           <Text style={styles.botaoTexto}>Aumentar</Text>
         </Pressable>
       </View>
@@ -84,18 +84,18 @@ const styles = StyleSheet.create({
   rotulo: { fontSize: 16, fontWeight: '600', color: cores.textoPrincipal },
   valor: { fontSize: 20, fontWeight: '700', color: cores.textoPrincipal, textAlign: 'center' },
   trilho: { height: 8, backgroundColor: cores.borda, borderRadius: 4, marginHorizontal: 12, marginTop: 8 },
-  preenchido: { height: 8, backgroundColor: cores.azulPrimario, borderRadius: 4 },
+  preenchido: { height: 8, backgroundColor: cores.primario, borderRadius: 4 },
   botaoTrilho: {
     position: 'absolute', top: -8, width: 24, height: 24, marginLeft: -12, borderRadius: 12,
-    backgroundColor: cores.azulPrimario, borderWidth: 3, borderColor: cores.branco,
+    backgroundColor: cores.primario, borderWidth: 3, borderColor: cores.branco,
   },
   extremos: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 },
   extremo: { fontSize: 14, color: cores.textoSecundario },
   botoes: { flexDirection: 'row', gap: 12 },
   botao: {
     flex: 1, flexDirection: 'row', gap: 6, alignItems: 'center', justifyContent: 'center',
-    minHeight: TOQUE_MINIMO, borderWidth: 2, borderColor: cores.azulPrimario, borderRadius: 10, backgroundColor: cores.branco,
+    minHeight: TOQUE_MINIMO, borderWidth: 2, borderColor: cores.primario, borderRadius: 10, backgroundColor: cores.branco,
   },
-  botaoTexto: { color: cores.azulPrimario, fontWeight: '700', fontSize: 16 },
+  botaoTexto: { color: cores.primario, fontWeight: '700', fontSize: 16 },
   inativo: { opacity: 0.45 },
 });

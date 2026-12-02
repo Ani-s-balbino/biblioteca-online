@@ -14,7 +14,7 @@ function Canal({ icone, titulo, detalhe, botao, onPress, testID }) {
   return (
     <Cartao testID={testID}>
       <View style={styles.linha} accessible accessibilityLabel={`${titulo}: ${detalhe}`}>
-        <Icone nome={icone} tamanho={30} cor={cores.azulPrimario} />
+        <Icone nome={icone} tamanho={30} cor={cores.primario} />
         <View style={{ flex: 1 }}>
           <Text style={styles.titulo}>{titulo}</Text>
           <Text style={styles.detalhe}>{detalhe}</Text>

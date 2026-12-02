@@ -10,7 +10,7 @@ export default function Inicio() {
   if (!carregado) {
     return (
       <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: cores.fundoClaro }}>
-        <ActivityIndicator size="large" color={cores.azulPrimario} accessibilityLabel="Carregando" />
+        <ActivityIndicator size="large" color={cores.primario} accessibilityLabel="Carregando" />
       </View>
     );
   }
