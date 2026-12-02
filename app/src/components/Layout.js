@@ -21,7 +21,7 @@ export const Tela = forwardRef(function Tela({ children, style, testID }, ref) {
   );
 });
 
-// Cartão branco. Links e textos em Azul Secundário ficam sempre dentro de um cartão (contraste).
+// Cartão branco, para agrupar campos e textos. O Azul Secundário já tem contraste sobre o fundo claro.
 export function Cartao({ children, style, testID }) {
   return <View style={[styles.cartao, style]} testID={testID}>{children}</View>;
 }
