@@ -106,4 +106,4 @@ Os testes de tela e de fluxo (sem navegador) rodam com `npm test`. Eles cobrem c
 
 ## Decisões tomadas a partir do protótipo
 
-O arquivo "Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf", na pasta acima desta, traz as 21 telas atualizadas e, na última página, cada ponto do protótipo que precisou de decisão. Por exemplo: a Tela de Termos entrou no cadastro, a tela Minha Biblioteca foi criada e o Azul Secundário (#1459A8) passou no contraste também sobre o fundo claro.
+O arquivo "Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf", na pasta `docs` do repositório, traz as 21 telas atualizadas e, na última página, cada ponto do protótipo que precisou de decisão. Por exemplo: a Tela de Termos entrou no cadastro, a tela Minha Biblioteca foi criada e o Azul Secundário (#1459A8) passou no contraste também sobre o fundo claro.

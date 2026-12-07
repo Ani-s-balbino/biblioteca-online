@@ -40,7 +40,7 @@ React Native com Expo (SDK 58) em JavaScript, Jest e Playwright para testes. Dad
 
 ## Evidence on Hand
 - Especificação refinada: Especificacao-refinada.md (na pasta acima do app).
-- PDF de desenhos de tela (revisão de dezembro de 2026): Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf.
+- PDF de desenhos de tela (revisão de dezembro de 2026): docs/Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf.
 - Testes: 81 testes Jest e 4 testes de navegador (Playwright).
 - Ausente: fotos reais de livros (as capas são ilustrações geradas no app), sinopses reais, depoimentos, dados de uso e a imagem de capa descrita acima.
 
