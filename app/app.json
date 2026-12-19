@@ -32,7 +32,8 @@
           "photosPermission": "O aplicativo usa suas fotos para trocar a foto do perfil."
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      "expo-status-bar"
     ]
   }
 }
