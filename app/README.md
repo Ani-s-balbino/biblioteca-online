@@ -1,109 +1,141 @@
-# Biblioteca Online – aplicativo Android
+# Biblioteca Online: aplicativo Android
 
-Aplicativo feito em React Native com Expo a partir do protótipo descrito no TCC. Tem todas as telas do protótipo: login, cadastro em 7 etapas, telas de erro, Home, Detalhes do Livro, Empréstimo, Minha Biblioteca, Clube Literário, Perfil, Termos e Políticas, Suporte para Pessoas com Deficiência e Ajuda.
+Aplicativo demonstrativo feito em React Native com Expo a partir do protótipo descrito no trabalho de conclusão de curso. Reúne login, cadastro em sete etapas, telas de erro, Home, detalhes do livro, empréstimo, Minha Biblioteca, Clube Literário, perfil, termos, suporte para pessoas com deficiência e ajuda.
 
-O aplicativo ainda não tem servidor. Os dados (contas, empréstimos, resenhas, mensagens) ficam salvos no próprio celular, e as respostas dos chats são simuladas.
+O aplicativo ainda não tem servidor. Contas, empréstimos, resenhas e mensagens ficam no próprio celular; as respostas dos chats são simuladas. As consultas de CEP e de cidades utilizam ViaCEP e IBGE quando há conexão.
 
-Dica para o NVDA: este arquivo é organizado por títulos. Use a tecla H para pular de uma seção para a outra.
+Este documento é organizado por títulos para facilitar a navegação com leitores de tela. No NVDA, pressione `H` para percorrer os títulos.
 
 ## O que você precisa ter instalado
 
-1. **Node.js**, versão LTS (20 ou mais nova). Para conferir, abra o terminal e digite `node -v`.
-2. **Android Studio**, que você já tem. Ele traz o `adb`, o programa que conversa com o celular pelo cabo USB.
-3. No celular Android: **Depuração USB** ligada, em Configurações, Opções do desenvolvedor.
-4. No celular: o aplicativo **Expo Go**, da Play Store (só para o Caminho 1).
+1. **Node.js:** versão LTS 20 ou mais nova. Para conferir, execute `node -v`.
+2. **Android Studio:** fornece o Android SDK e o `adb`, usado para conversar com o celular pelo cabo USB.
+3. **Celular Android:** Depuração USB ativada em Opções do desenvolvedor, se for executar pelo cabo.
+4. **Expo Go:** aplicativo da Play Store, necessário apenas para o primeiro caminho de execução.
 
 ## Primeiro passo: instalar as dependências
 
-Faça isso uma vez só, e de novo sempre que o arquivo `package.json` mudar.
+Faça isso uma vez e repita quando o `package.json` mudar.
 
-1. Abra a pasta `app` no VS Code. No menu Arquivo, use Abrir Pasta (atalho Ctrl+K e depois Ctrl+O).
-2. Abra o terminal com Ctrl+' (Ctrl e a tecla de aspas simples).
-3. Digite o comando abaixo e pressione Enter:
+1. Abra a pasta `app` no VS Code.
+2. Abra o terminal integrado.
+3. Execute:
 
-```
+```bash
 npm install
 ```
 
-O comando baixa as bibliotecas para a pasta `node_modules`. Pode levar alguns minutos. Quando terminar, o cursor do terminal volta a aceitar comandos.
+O comando instala as dependências na pasta `node_modules`.
 
-## Caminho 1 (mais rápido): abrir no Expo Go pelo cabo USB
+## Caminho 1: abrir no Expo Go pelo cabo USB
 
-1. Ligue o celular no computador pelo cabo USB e aceite a pergunta "Permitir depuração USB?" no celular.
-2. No terminal do VS Code, digite:
+1. Conecte o celular ao computador e aceite a solicitação de depuração USB.
+2. No terminal, execute:
 
-```
+```bash
 npm run android
 ```
 
-3. O Expo prepara o aplicativo e abre o Expo Go no celular sozinho. A primeira abertura demora mais.
-4. Para parar, volte ao terminal e pressione Ctrl+C.
+3. O Expo prepara o projeto e abre o Expo Go no celular. A primeira abertura pode demorar mais.
+4. Para encerrar, volte ao terminal e pressione `Ctrl+C`.
 
-Se aparecer um erro dizendo que o `adb` não foi encontrado, a variável `ANDROID_HOME` precisa apontar para a pasta do SDK do Android, que normalmente é `C:\Users\SEU_USUARIO\AppData\Local\Android\Sdk`.
+Se o `adb` não for encontrado, confira se `ANDROID_HOME` aponta para a pasta do Android SDK, normalmente `C:\Users\SEU_USUARIO\AppData\Local\Android\Sdk`.
 
-Sem cabo: rode `npx expo start`, procure no terminal o endereço que começa com `exp://` e digite esse endereço no Expo Go, na opção "Enter URL manually". O computador e o celular precisam estar na mesma rede Wi-Fi.
+Sem cabo, execute `npx expo start`, localize no terminal o endereço `exp://` e informe-o no Expo Go usando **Enter URL manually**. Computador e celular precisam estar na mesma rede Wi-Fi.
 
-## Caminho 2: instalar o aplicativo de verdade no celular
+## Caminho 2: gerar e instalar o aplicativo no celular
 
-Esse caminho gera o aplicativo "Biblioteca Online" com ícone próprio, sem precisar do Expo Go. Ele usa o Android Studio por baixo e, na primeira vez, pode levar de 10 a 20 minutos.
+Este caminho gera o aplicativo com ícone próprio, sem depender do Expo Go.
 
-1. Ligue o celular pelo cabo USB, como no Caminho 1.
-2. No terminal, digite:
+1. Conecte o celular pelo cabo USB e confirme a depuração USB.
+2. Execute:
 
-```
+```bash
 npm run instalar-no-celular
 ```
 
-O comando cria a pasta `android`, compila o aplicativo e instala no celular. Não edite a pasta `android` à mão: ela é gerada de novo pelo Expo.
+O comando gera a pasta `android`, compila e instala no aparelho. Não edite manualmente a pasta `android`: ela é gerada pelo Expo.
 
-## Ver no navegador (opcional)
+## Executar no navegador
 
-Para conferir algo rápido no computador, digite `npm run web`. O aplicativo abre no navegador e também funciona com o NVDA.
+Para uma conferência rápida no computador, execute:
 
-## Dados de teste
+```bash
+npm run web
+```
+
+O aplicativo abre no navegador e pode ser explorado com NVDA. A experiência web não substitui a validação no Android com TalkBack.
+
+## Dados de demonstração
 
 - Conta pronta: e-mail `teste@biblioteca.com`, senha `123456`.
-- Para ver a Tela de Erro – Serviço Indisponível, entre com o e-mail `indisponivel@teste.com` e qualquer senha.
-- Para ver a Tela de Erro – Credenciais Inválidas, use uma senha errada.
-- Ao digitar um CEP válido no cadastro, a rua, o estado e a cidade são preenchidos pela internet (ViaCEP e IBGE). Sem internet, a cidade vira um campo de texto.
+- Para a tela de serviço indisponível: use `indisponivel@teste.com` e qualquer senha.
+- Para erro de credenciais: use uma senha incorreta.
+- Um CEP válido pode preencher rua, estado e cidade por meio dos serviços ViaCEP e IBGE. Sem internet, a cidade passa a ser um campo de texto.
 
-Os dados ficam no celular. Para começar do zero, apague os dados do aplicativo nas configurações do Android (no Caminho 1, os dados do Expo Go).
+Os dados ficam no dispositivo. Para começar novamente, apague os dados do aplicativo nas configurações do Android. Ao usar Expo Go, limpe os dados do Expo Go.
 
 ## Acessibilidade
 
-- Toda tela tem título marcado como título, e o foco do TalkBack vai para ele quando a tela abre.
-- Todo botão de ícone tem nome: "Voltar", "Ajuda", "Mostrar senha", "Editar Endereço", "Enviar mensagem".
-- Erros e mensagens de sucesso são anunciados automaticamente.
-- O Tempo de empréstimo e a nota da resenha são controles ajustáveis: no TalkBack, deslize para cima ou para baixo com um dedo. Também há os botões Diminuir e Aumentar.
-- As listas de seleção (Estado, Cidade, Dia, Formato) abrem uma janela com botões de opção. A de cidades tem um campo para filtrar.
-- Botões têm pelo menos 48 pontos de altura, e as cores seguem a paleta do protótipo.
+- As telas têm títulos semânticos e o foco do TalkBack é direcionado ao título quando a tela abre.
+- Botões de ícone possuem nomes acessíveis, como **Voltar**, **Ajuda**, **Mostrar senha**, **Editar** seguido do nome do campo, na tela de confirmação do cadastro e **Enviar mensagem**.
+- Erros e mensagens de sucesso são apresentados e anunciados.
+- Tempo de empréstimo e nota da resenha são controles ajustáveis pelo TalkBack e também oferecem botões **Diminuir** e **Aumentar**.
+- Listas de seleção abrem uma janela com opções de rádio; a lista de cidades também oferece filtro.
+- Os alvos de toque e a paleta seguem os requisitos definidos na especificação do projeto.
 
-## Testes automatizados (Appium, uiautodev)
+Essas são características implementadas/documentadas no código. A confirmação da experiência deve ser feita em aparelho Android real, com a versão de TalkBack usada no teste.
 
-Os elementos importantes têm `testID`. A lista completa, tela por tela, está no arquivo `IDS-DE-TESTE.md`.
+## Testes automatizados
 
-- No Android, o `testID` aparece como **resource-id** no Appium Inspector e no uiautodev. Confira no inspetor qual formato aparece no seu aparelho.
-- O nome lido pelo TalkBack aparece como **content-desc**. Ele serve para a estratégia "accessibility id" do Appium, por exemplo `Entrar` ou `Voltar`.
+Execute os comandos na pasta `app`.
 
-## Testes de navegador (Playwright)
+```bash
+npm test
+```
 
-Para testar o aplicativo no navegador, de ponta a ponta, rode `npm run test:e2e`. O comando gera a versão web, sobe um servidor local e abre o Chrome instalado no computador. Não precisa baixar navegadores.
+Executa a suíte Jest. Para separar por área:
 
-Os testes cobrem o cadastro completo (7 etapas, com o CEP simulado), a validação da etapa 1, a participação em um clube com envio de mensagem no chat e a tela de serviço indisponível.
+```bash
+npm run test:acessibilidade
+npm run test:unidade
+npm run test:integracao
+```
 
-Os testes de tela e de fluxo (sem navegador) rodam com `npm test`. Eles cobrem cadastro, clube, erro de serviço e Termos.
+Para verificar estilo e regras estáticas:
+
+```bash
+npm run lint
+```
+
+## Testes de navegador com Playwright
+
+Para executar os fluxos de ponta a ponta no navegador:
+
+```bash
+npm run test:e2e
+```
+
+O comando gera a versão web, inicia o servidor local e abre o Chrome instalado no computador. Os testes de navegador cobrem fluxos como cadastro, participação em clube e estados de erro. Eles não substituem testes de TalkBack em Android.
+
+## Identificadores para automação Android
+
+Os elementos importantes têm `testID`. A lista tela por tela está em [`IDS-DE-TESTE.md`](IDS-DE-TESTE.md).
+
+- No Android, o `testID` aparece como `resource-id` no Appium Inspector e no uiautodev. Confira o formato no inspetor do dispositivo.
+- O nome anunciado pelo TalkBack aparece como `content-desc` e pode ser usado pela estratégia **accessibility id** do Appium.
 
 ## Onde fica cada coisa
 
-- `src/app/`: as telas. Cada arquivo é uma tela, e o nome do arquivo é o endereço dela. Por exemplo, `src/app/login.js` é a tela de login.
-- `src/app/cadastro/`: as etapas do cadastro.
-- `src/app/(tabs)/`: as quatro abas do menu inferior.
-- `src/components/`: peças reaproveitadas, como Botão, Campo, Caixa de seleção, Lista de seleção e Cabeçalho.
-- `src/estado/AppContext.js`: onde os dados são guardados e as regras (entrar, emprestar, devolver).
+- `src/app/`: telas e rotas.
+- `src/app/cadastro/`: etapas do cadastro.
+- `src/app/(tabs)/`: quatro abas do menu inferior.
+- `src/components/`: componentes reutilizados, como Botão, Campo, Caixa de seleção, Lista de seleção e Cabeçalho.
+- `src/estado/AppContext.js`: estado local e regras de login, empréstimo e devolução.
 - `src/dados/`: livros, clubes, termos e opções das listas.
-- `src/tema.js`: as cores do protótipo.
-- `src/config.js`: telefones, WhatsApp e e-mail do suporte. Troque pelos contatos reais.
+- `src/tema.js`: tokens de cores, espaços e estilos.
+- `src/config.js`: telefones, WhatsApp e e-mail demonstrativos de suporte. Substitua-os por contatos reais antes de qualquer demonstração externa que apresente o suporte como canal ativo.
 
 ## Decisões tomadas a partir do protótipo
 
-O arquivo "Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf", na pasta `docs` do repositório, traz as 21 telas atualizadas e, na última página, cada ponto do protótipo que precisou de decisão. Por exemplo: a Tela de Termos entrou no cadastro, a tela Minha Biblioteca foi criada e o Azul Secundário (#1459A8) passou no contraste também sobre o fundo claro.
+O documento `Biblioteca Online - Desenhos de Tela (revisao 2026-12).pdf`, na pasta `docs` do repositório, apresenta as 21 telas e registra decisões de produto e acessibilidade. A [especificação refinada](../Especificacao-refinada.md) é a referência textual dos fluxos, da ordem de leitura e dos critérios de aceite.
