@@ -84,7 +84,7 @@ Os dados ficam no dispositivo. Para começar novamente, apague os dados do aplic
 - Listas de seleção abrem uma janela com opções de rádio; a lista de cidades também oferece filtro.
 - Os alvos de toque e a paleta seguem os requisitos definidos na especificação do projeto.
 
-Essas são características implementadas/documentadas no código. A confirmação da experiência deve ser feita em aparelho Android real, com a versão de TalkBack usada no teste.
+Essas são características implementadas e documentadas no código. A autora executou o aplicativo em um aparelho Android com TalkBack e ele está funcionando, mas falta registrar o modelo, as versões do Android e do TalkBack e o resultado por tela.
 
 ## Testes automatizados
 

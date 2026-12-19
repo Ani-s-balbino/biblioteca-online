@@ -11,7 +11,7 @@ O projeto foi concebido com acessibilidade desde o início, com atenção especi
 - **Acessibilidade:** fluxos projetados para funcionar com TalkBack e teclado, com textos compreensíveis em voz alta e sem depender exclusivamente de cor ou posição.
 - **Fluxos demonstrativos:** login, cadastro em sete etapas, Home, detalhes de livros, empréstimo, Minha Biblioteca, clube literário, agenda, chat simulado, perfil, termos, suporte e ajuda.
 - **Dados locais:** o aplicativo não tem servidor para autenticação, catálogo, empréstimos ou mensagens.
-- **Testes:** 85 testes Jest e testes de navegador com Playwright. Os resultados automatizados não substituem validação em aparelhos reais com TalkBack.
+- **Testes:** 85 testes Jest e testes de navegador com Playwright. A autora executou o aplicativo em um aparelho Android com TalkBack e ele está funcionando; não há relatório com data, aparelho e resultado por tela. Os testes automatizados não substituem essa validação.
 
 ## Tecnologias
 
