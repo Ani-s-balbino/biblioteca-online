@@ -1,3 +1,4 @@
+import { describe, test, expect } from "@jest/globals";
 import { cores, TOQUE_MINIMO } from "./tema";
 
 function luminancia(hex) {
