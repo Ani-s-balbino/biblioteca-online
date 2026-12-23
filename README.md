@@ -13,6 +13,10 @@ O projeto foi concebido com acessibilidade desde o início, com atenção especi
 - **Dados locais:** o aplicativo não tem servidor para autenticação, catálogo, empréstimos ou mensagens.
 - **Testes:** 85 testes Jest e testes de navegador com Playwright. A autora executou o aplicativo em um aparelho Android com TalkBack e ele está funcionando; não há relatório com data, aparelho e resultado por tela. Os testes automatizados não substituem essa validação.
 
+## Identidade visual
+
+A paleta segue a direção compartilhada Ameixa e Cacau: papel marfim, ameixa como ação principal, rosa antigo e lavanda como acentos, cacau como apoio e verde/vermelho fechados para estados. A leitura continua priorizando superfícies quentes, texto escuro e alvos de toque de pelo menos 48 dp. A paleta é centralizada em `app/src/tema.js` e verificada por testes de contraste.
+
 ## Tecnologias
 
 React Native com Expo SDK 58, JavaScript, Expo Router, AsyncStorage, Jest, Testing Library e Playwright.
