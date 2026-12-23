@@ -1,19 +1,29 @@
 // Cores do protótipo (WCAG 2.1) e medidas usadas em todo o aplicativo.
 export const cores = {
-  primario: '#6E4220', // nogueira: botões principais e destaques (8,5:1 com texto branco)
-  secundario: '#6E4220', // links e botões secundários (7,5:1 sobre o fundo claro)
-  verdeAcao: '#1B5E20', // confirmação e sucesso (7,9:1 com texto branco)
-  vermelhoErro: '#B3261E', // alertas e erros (6,5:1 com texto branco)
-  fundoClaro: '#F6F0E6', // papel quente: fundo das telas
-  textoPrincipal: '#2B1D14', // títulos e parágrafos (14,4:1)
-  textoSecundario: '#5E4B3D', // descrições e textos auxiliares (7,3:1)
+  // Ameixa e Cacau: identidade editorial acolhedora, mantendo a leitura em primeiro plano.
+  primario: '#6D3F67', // botões principais e ações primárias: 8,21:1 com texto branco
+  secundario: '#654637', // links e detalhes terrosos; verificar o par no componente antes de usar como texto
+  verdeAcao: '#36664F', // confirmação e sucesso: 6,62:1 com texto branco
+  vermelhoErro: '#A02F42', // alertas e erros: 7,05:1 com texto branco
+  fundoClaro: '#FBF7F6', // papel marfim rosado
+  superficie: '#FFFCFB',
+  textoPrincipal: '#30242D', // texto sobre fundo: 13,94:1
+  textoSecundario: '#62545F', // texto auxiliar sobre fundo: 6,68:1
   branco: '#FFFFFF',
-  borda: '#7D6655', // contorno de campos: acima de 4,5:1 sobre branco (mínimo 3:1 da WCAG 1.4.11)
-  bordaClara: '#7A6252', // contorno de controles como o interruptor desligado (acima de 4,5:1 sobre branco)
-  linha: '#E6DCCB', // divisórias suaves
-  primarioClaro: '#F0DFC4',
-  verdeClaro: '#E8F5E9',
-  vermelhoClaro: '#FDECEA',
+  borda: '#7D6C78',
+  bordaClara: '#7D6C78',
+  linha: '#D7C7D0',
+  primarioClaro: '#E8DCE8',
+  rosaAntigo: '#9C4568',
+  rosaClaro: '#F3E1E8',
+  lavanda: '#5D4770',
+  lavandaClaro: '#EBE4F1',
+  dourado: '#805B1D',
+  douradoClaro: '#F5E9C9',
+  azulInformacao: '#365C83',
+  azulClaro: '#E5EDF5',
+  verdeClaro: '#E3EFE8',
+  vermelhoClaro: '#F7E3E6',
 };
 
 // Tamanho mínimo de área de toque recomendado (48 x 48).
